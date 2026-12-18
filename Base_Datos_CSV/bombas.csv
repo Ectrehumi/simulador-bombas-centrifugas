@@ -1,0 +1,7 @@
+﻿bomba_id,nombre,fabricante,modelo,tipo_bomba,origen_datos,fuente,rpm_nominal,observaciones
+ZHOU_2013,Bomba Zhou (2013),,,centrifuga,Notebook Zhou-Anton-Xue,"Zhou (2013), Tabla 2",2850,
+ANTON_2022,Bomba Anton (2022),,PCN 65/200,centrifuga,Notebook Zhou-Anton-Xue,"Anton (2022), Tabla 1",2900,
+XUE_2022,Bomba Xue (2022),,,centrifuga,Notebook Zhou-Anton-Xue,"Xue (2022), Tabla 3",7500,
+CARRANZA_P1,Bomba P-1,,,centrifuga,Notebook Metanol-agua,"Carranza (1985), gráficos 1.7, 1.15 y 1.16",3430,Metanol-agua 50 %; confirmar base de composición
+CARRANZA_P2,Bomba P-2,,,centrifuga,Notebook Metanol-agua,"Carranza (1985), gráficos 1.7, 1.15 y 1.16",3480,Metanol 99.5 %
+CARRANZA_P3,Bomba P-3,,,centrifuga,Notebook Metanol-agua,"Carranza (1985), gráficos 1.7, 1.15 y 1.16",3480,Agua de fondos

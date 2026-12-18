@@ -1,0 +1,7 @@
+﻿curva_id,bomba_id,tipo_curva,tipo_dato,rpm,diametro_impulsor_mm,fluido_id,temperatura_C,norma_prueba,metodo_origen,fuente,observaciones,sistema_id_preferido,eficiencia_origen
+ZHOU_2013_QH_2850,ZHOU_2013,QH,publicado,2850,,AGUA_20C,20,,Transcripción del notebook,"Zhou (2013), Tabla 2",,DARCY_REFERENCIA,publicada
+ANTON_2022_QH_2900,ANTON_2022,QH,publicado,2900,,AGUA_20C,20,,Transcripción del notebook; caudal L/s × 3.6,"Anton (2022), Tabla 1",,DARCY_REFERENCIA,publicada
+XUE_2022_QH_7500,XUE_2022,QH,publicado,7500,,AGUA_20C,20,,Transcripción del notebook,"Xue (2022), Tabla 3",,DARCY_REFERENCIA,publicada
+CARRANZA_P1_QH_3430,CARRANZA_P1,QH,catálogo digitalizado,3430,,METANOL_AGUA_50,26.67,,Transcripción del notebook; US GPM convertido a m³/h,"Carranza (1985), gráficos 1.7, 1.15 y 1.16",60 % constante supuesto en el notebook; no es curva medida.,CARRANZA_P1_SISTEMA,diseno_supuesto
+CARRANZA_P2_QH_3480,CARRANZA_P2,QH,catálogo digitalizado,3480,,METANOL_995,37.78,,Transcripción del notebook; US GPM convertido a m³/h,"Carranza (1985), gráficos 1.7, 1.15 y 1.16",60 % constante supuesto en el notebook; no es curva medida.,CARRANZA_P2_SISTEMA,diseno_supuesto
+CARRANZA_P3_QH_3480,CARRANZA_P3,QH,catálogo digitalizado,3480,,AGUA_FONDOS,98.89,,Transcripción del notebook; US GPM convertido a m³/h,"Carranza (1985), gráficos 1.7, 1.15 y 1.16",60 % constante supuesto en el notebook; no es curva medida.,CARRANZA_P3_SISTEMA,diseno_supuesto

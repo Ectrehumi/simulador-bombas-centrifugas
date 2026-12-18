@@ -1,0 +1,7 @@
+﻿tramo_id,sistema_id,rama_id,longitud_m,diametro_interno_m,rugosidad_absoluta_m,material,accesorios_K_total,observaciones,fraccion_diseno,presion_base_psi,resistencia_psi_GPM2,Cv
+DARCY_T1,DARCY_REFERENCIA,Principal,100,0.1,4.6e-05,,4,Notebook Zhou–Anton–Xue,,,,
+CARRANZA_P1_SISTEMA_R1,CARRANZA_P1_SISTEMA,Alimentación,,,,,,Parámetros históricos de Carranza.,1.0,34.629,0.1256,3.64
+CARRANZA_P2_SISTEMA_R1,CARRANZA_P2_SISTEMA,Recirculación,,,,,,Parámetros históricos de Carranza.,0.5536,20.816,0.02479,1.77
+CARRANZA_P2_SISTEMA_R2,CARRANZA_P2_SISTEMA,Destilado,,,,,,Parámetros históricos de Carranza.,0.4464,12.2,0.10785,2.58
+CARRANZA_P3_SISTEMA_R1,CARRANZA_P3_SISTEMA,Recirculación,,,,,,Parámetros históricos de Carranza.,0.508,10.526,0.068522,1.37
+CARRANZA_P3_SISTEMA_R2,CARRANZA_P3_SISTEMA,Desecho,,,,,,Parámetros históricos de Carranza.,0.492,13.362,0.128547,1.072

@@ -1,0 +1,6 @@
+﻿fluido_id,nombre,fase,temperatura_C,densidad_kg_m3,viscosidad_dinamica_Pa_s,fuente,observaciones,gravedad_especifica
+AGUA_20C,Agua,liquido,20,998.0,0.001002,Notebook Zhou-Anton-Xue,Confirmar condición de temperatura,0.998
+METANOL_AGUA_50,Mezcla metanol-agua 50 %,liquido,26.67,914.0,0.000925,Notebook Metanol-agua,Valores históricos del notebook. Confirmar base de composición.,0.9143
+METANOL_995,Metanol 99.5 %,liquido,37.78,797.18,0.00017,Notebook Metanol-agua,Valores históricos del notebook; verificar a condiciones reales.,0.7948
+AGUA_FONDOS,Agua de fondos,liquido,98.89,998.75,0.00027,Notebook Metanol-agua,Valores históricos del notebook; verificar a condiciones reales.,0.99875
+ETANOL_20C,Etanol (orientativo),liquido,20,789,0.001074,Valor orientativo de la entrega anterior,No validado para diseño.,0.789

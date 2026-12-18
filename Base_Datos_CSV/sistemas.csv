@@ -1,0 +1,5 @@
+﻿sistema_id,nombre,fluido_id,desnivel_m,presion_succion_kPa_abs,presion_descarga_objetivo_kPa_abs,configuracion,observaciones,modelo,A_psi,B_psi_GPM2
+DARCY_REFERENCIA,Darcy–Weisbach: instalación de referencia,AGUA_20C,28,,,serie,"Caso común de Zhou, Anton y Xue; presión de referencia igual en ambos extremos.",darcy,,
+CARRANZA_P1_SISTEMA,Bomba P-1 – Carranza,METANOL_AGUA_50,,,,paralelo_carranza,Modelo histórico de presión; coeficientes en psi y US GPM.,carranza,7.89,0.0085
+CARRANZA_P2_SISTEMA,Bomba P-2 – Carranza,METANOL_995,,,,paralelo_carranza,Modelo histórico de presión; coeficientes en psi y US GPM.,carranza,10.328,0.00624
+CARRANZA_P3_SISTEMA,Bomba P-3 – Carranza,AGUA_FONDOS,,,,paralelo_carranza,Modelo histórico de presión; coeficientes en psi y US GPM.,carranza,4.324,0.002735

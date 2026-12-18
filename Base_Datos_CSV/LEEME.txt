@@ -1,0 +1,64 @@
+BASE DE DATOS CSV DEL SIMULADOR DE BOMBAS
+
+La aplicación lee estas seis tablas al iniciar y en cada nueva ejecución de
+Streamlit. Pulse "Recargar catálogo CSV" después de guardar cambios. La ruta
+se resuelve a partir de catalogo.py, no de la carpeta de trabajo de la terminal.
+
+RELACIONES
+bombas.bomba_id -> curvas.bomba_id -> puntos_curva.curva_id
+puntos_curva.bomba_id debe coincidir con curvas.bomba_id.
+fluidos.fluido_id -> curvas.fluido_id y sistemas.fluido_id
+sistemas.sistema_id -> curvas.sistema_id_preferido y tramos_tuberia.sistema_id
+Una bomba puede tener varias curvas (cada curva_id es único).
+
+CÓMO AGREGAR UNA BOMBA O UNA CURVA
+1. Agregar una fila en bombas.csv (bomba_id único, nombre). Para una bomba
+   existente, no duplicar su registro.
+2. En curvas.csv agregar un curva_id único, bomba_id, tipo_curva=QH, rpm,
+   fuente, tipo_dato y, cuando se conozcan, diámetro y fluido. Puede usar un
+   sistema de referencia existente en sistema_id_preferido o dejarlo vacío
+   para seleccionar otro sistema en la interfaz. eficiencia_origen:
+   publicada, diseno_supuesto o no_especificada.
+3. Agregar al menos tres filas en puntos_curva.csv con el mismo curva_id,
+   bomba_id consistente, punto entero único, caudal_m3_h y altura_m no
+   negativos; no repetir caudales por curva. La eficiencia es opcional
+   (0 a 100%). No se interpolan eficiencias a través de puntos faltantes.
+4. Si el fluido es nuevo, añadirlo a fluidos.csv antes de referenciar su ID.
+   Introducir densidad y viscosidad positivas, temperatura y fuente.
+   Si no conoce la propiedad, dejarla vacía y completarla en la interfaz.
+   gravedad_especifica se usa en Carranza; si falta, se aproxima por rho/1000.
+5. Si requiere otra instalación, añadirla a sistemas.csv y sus tramos a
+   tramos_tuberia.csv (ver abajo). También puede seleccionar una ya existente.
+6. Guardar los CSV en UTF-8, separados por coma, con punto decimal.
+   Conservar exactamente las cabeceras. En campos de texto que contienen
+   comas usar comillas dobles. No escribir "N/A", guiones ni ceros para
+   indicar valores desconocidos: dejar las celdas vacías.
+7. Pulsar "Recargar catálogo CSV" en la aplicación y seleccionar la nueva
+   bomba/curva. No se modifica app.py. Para la versión publicada, copiar los
+   CSV actualizados al repositorio y dejar que Streamlit despliegue el cambio.
+
+SISTEMAS Y TRAMOS
+- darcy: configuracion=serie; desnivel_m obligatorio. Opcionalmente ingresar
+  ambas presiones absolutas (kPa) para calcular Δp/(rho*g); si ambas están
+  vacías se supone diferencia de presión nula. Cada tramo tiene el mismo
+  rama_id, longitud y diámetro positivos, rugosidad y K no negativos.
+  Las pérdidas de los tramos se suman en serie; no se representan redes
+  generales con ramales en paralelo.
+- carranza: configuracion=paralelo_carranza; A_psi y B_psi_GPM2 obligatorios.
+  Cada ramal en tramos_tuberia.csv incluye rama_id, fraccion_diseno,
+  presion_base_psi, resistencia_psi_GPM2 y Cv. Fracciones positivas con
+  suma próxima a 1; R no negativa y Cv positivo. Los demás campos de
+  tubería pueden quedar vacíos para este modelo histórico.
+
+UNIDADES: Q m³/h; H m; eficiencia %; potencia kW; velocidad rpm; densidad
+kg/m³; viscosidad Pa·s; longitud y diámetros m (salvo mm explícitos);
+rugosidad m; presión kPa absolutos, salvo columnas Carranza en psi.
+No convertir de nuevo los caudales de Anton ni Carranza: ya están en m³/h.
+
+CONTENIDO: 6 bombas, 6 curvas QH y 69 puntos de los notebooks originales;
+5 fluidos (incluido etanol orientativo) y 4 sistemas (Darcy y tres Carranza).
+La eficiencia de Carranza (60%) es un supuesto de diseño del notebook.
+Los campos de potencia y NPSHr conservan espacio para datos verificados;
+no se utilizan todavía para los cálculos. No inventar datos faltantes.
+Las ediciones hechas en pantalla solo afectan la simulación, no escriben
+en los CSV. Respaldar los archivos antes de modificarlos.
